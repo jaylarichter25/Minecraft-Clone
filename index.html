@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Candy Kingdom</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="overlay">
+      <h1 class="title">Candy Kingdom</h1>
+      <p class="subtitle">Click to play</p>
+      <p class="save-note" id="save-note"></p>
+      <p class="controls">
+        WASD move · Mouse look · Space jump / swim<br />
+        Left click break / attack · Right click place / shoot · 1–9, 0, − / scroll pick item<br />
+        C craft · Esc pause
+      </p>
+    </div>
+
+    <div id="pause" class="hidden">
+      <div class="panel">
+        <h2>Paused</h2>
+        <button id="resume" class="candy-btn pink">Resume</button>
+        <button id="save-world" class="candy-btn mint">Save World</button>
+        <button id="new-world" class="candy-btn lavender">New World</button>
+        <p id="pause-hint" class="pause-hint"></p>
+      </div>
+    </div>
+
+    <div id="death" class="hidden screen">
+      <div class="panel danger">
+        <h2>You got eaten by vegetables!</h2>
+        <p class="screen-text">Back to your spawn point with full hearts.</p>
+        <button id="respawn" class="candy-btn pink">Respawn</button>
+        <p id="death-hint" class="pause-hint"></p>
+      </div>
+    </div>
+
+    <div id="victory" class="hidden screen">
+      <div class="panel victory">
+        <h2>You saved the Candy Kingdom!</h2>
+        <p class="screen-text">The Veggie Villain is defeated. Your portal is now a golden trophy.</p>
+        <button id="keep-playing" class="candy-btn mint">Keep Playing</button>
+        <p id="victory-hint" class="pause-hint"></p>
+      </div>
+    </div>
+
+    <div id="craft" class="hidden screen">
+      <div class="panel craft-panel">
+        <h2>Crafting</h2>
+        <div id="craft-list"></div>
+        <button id="craft-close" class="candy-btn lavender">Close (C)</button>
+        <p id="craft-hint" class="pause-hint"></p>
+      </div>
+    </div>
+
+    <div id="underwater"></div>
+    <div id="heat"></div>
+    <div id="hurt-flash"></div>
+    <div id="fade"></div>
+    <div id="damage-numbers"></div>
+    <div id="boss-bar">
+      <div class="boss-name">THE VEGGIE VILLAIN</div>
+      <div class="boss-track"><div id="boss-fill"></div></div>
+      <div id="boss-beams"></div>
+    </div>
+    <div id="compass">
+      <div id="compass-arrow"></div>
+      <div id="compass-text"></div>
+    </div>
+    <div id="leaves"></div>
+    <div id="announce"></div>
+    <div id="pickups"></div>
+    <div id="fps">-- FPS</div>
+    <div id="crosshair"></div>
+    <div id="block-name"></div>
+    <div id="toast"></div>
+    <div id="hud-bottom">
+      <div id="hearts"></div>
+      <div id="hotbar"></div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
